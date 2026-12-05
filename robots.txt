@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hirenchhatbar.github.io/sitemap-index.xml
